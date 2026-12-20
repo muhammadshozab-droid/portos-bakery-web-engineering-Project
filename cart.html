@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | Porto's Donuts</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/products.js" defer></script>
+    <script src="js/forms.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+    <div class="nav-wrap">
+        <a class="brand" href="index.html">
+            <img src="images/logo/portos-logo.jpg" alt="Porto's Donut logo">
+            <span>PORTO'S <small>DONUTS & BAKERY</small></span>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="custom-orders.html">Custom Orders</a>
+            <a href="contact.html">Contact</a>
+            <a class="cart-link" href="cart.html">Cart <span class="cart-count">0</span></a>
+        </nav>
+    </div>
+</header>
+<main>
+    <section class="page-banner"><p class="eyebrow">Your selected treats</p><h1>Shopping Cart</h1><p>Review your items before continuing to the demo checkout.</p></section>
+    <section class="section cart-section">
+        <div class="cart-main">
+            <div class="cart-title-row"><h2>Cart items</h2><button id="clear-cart" class="text-button" type="button">Clear Cart</button></div>
+            <div id="cart-items"><p class="loading-text">Loading cart...</p></div>
+        </div>
+        <aside class="cart-summary">
+            <h2>Order Summary</h2>
+            <div class="summary-line"><span>Total items</span><strong id="cart-total-items">0</strong></div>
+            <div class="summary-line"><span>Subtotal</span><strong id="cart-subtotal">PKR 0</strong></div>
+            <div class="summary-line summary-total"><span>Total</span><strong id="cart-total">PKR 0</strong></div>
+            <a class="button button-outline full-button" href="menu.html">Continue Shopping</a>
+        </aside>
+    </section>
+    <section class="section checkout-section">
+        <form id="checkout-form" class="form-card checkout-card">
+            <p class="eyebrow">checkout</p><h2>Customer details</h2>
+            <div class="form-row"><div class="form-group"><label for="checkout-name">Full name</label><input id="checkout-name" name="name" type="text" required></div><div class="form-group"><label for="checkout-phone">Phone number</label><input id="checkout-phone" name="phone" type="tel" pattern="[0-9+() -]{7,20}" required></div></div>
+            <div class="form-group"><label for="checkout-address">Delivery address</label><textarea id="checkout-address" name="address" rows="3" required></textarea></div>
+            <button class="button button-dark" type="submit">Place Order</button>
+            <p id="checkout-message" class="form-message" aria-live="polite"></p>
+        </form>
+    </section>
+</main><footer class="site-footer">
+    <div class="footer-grid">
+        <div>
+            <div class="footer-brand">PORTO'S DONUTS</div>
+            <p>Sweet treats, cakes and bakery favourites in Quetta.</p>
+        </div>
+        <div>
+            <h3>Explore</h3>
+            <a href="menu.html">Our Menu</a>
+            <a href="about.html">About Porto's</a>
+            <a href="custom-orders.html">Custom Orders</a>
+        </div>
+        <div>
+            <h3>Get in touch</h3>
+            <a href="tel:+923168192611">+92 316 8192611</a>
+            <a href="contact.html">Locations and hours</a>
+            <a href="https://www.facebook.com/PortosBakeryQuetta/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© <span id="current-year"></span> Porto's Donuts Quetta</span>
+        <span>Student website prototype</span>
+    </div>
+</footer>
+</body>
+</html>

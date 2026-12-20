@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Porto's Donuts</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/products.js" defer></script>
+    <script src="js/forms.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+    <div class="nav-wrap">
+        <a class="brand" href="index.html">
+            <img src="images/logo/portos-logo.jpg" alt="Porto's Donut logo">
+            <span>PORTO'S <small>DONUTS & BAKERY</small></span>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="custom-orders.html">Custom Orders</a>
+            <a href="contact.html">Contact</a>
+            <a class="cart-link" href="cart.html">Cart <span class="cart-count">0</span></a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </div>
+</header>
+<main>
+    <section class="hero home-hero">
+        <div class="hero-copy">
+            <p class="eyebrow">A little sweetness goes a long way</p>
+            <h1>Good days start with <span>something sweet.</span></h1>
+            <p class="hero-text">Explore donuts, cakes and bakery treats from Porto's Donuts in Quetta.</p>
+            <div class="hero-actions">
+                <a class="button button-dark" href="menu.html">Explore the Menu</a>
+                <a class="text-link" href="about.html">Get to know Porto's</a>
+            </div>
+            <div class="hero-footnote">Donuts · Cakes · Desserts · Savoury treats</div>
+        </div>
+        <div class="hero-photo-wrap">
+            <img class="hero-photo" src="https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery4.webp" alt="Assorted donuts displayed at Porto's Donuts">
+            <div class="photo-label"><span>PORTO'S</span><small>Donuts in Quetta</small></div>
+        </div>
+    </section>
+    <section class="section section-white">
+        <div class="section-heading">
+            <div><p class="eyebrow">Find your favourite</p><h2>Explore our menu</h2></div>
+            <a class="text-link" href="menu.html">View full menu →</a>
+        </div>
+        <div class="category-grid">
+            <a class="category-tile category-donuts" href="menu.html?category=Donuts"><span>01</span><strong>Donuts</strong><small>Glazed and chocolate topped</small></a>
+            <a class="category-tile category-cakes" href="menu.html?category=Cakes"><span>02</span><strong>Cakes</strong><small>For everyday treats and occasions</small></a>
+            <a class="category-tile category-desserts" href="menu.html?category=Desserts"><span>03</span><strong>Desserts</strong><small>Something sweet to enjoy</small></a>
+            <a class="category-tile category-savoury" href="menu.html?category=Savoury"><span>04</span><strong>Savoury</strong><small>Bakery snacks and sandwiches</small></a>
+        </div>
+    </section>
+    <section class="section featured-section">
+        <div class="section-heading">
+            <div><p class="eyebrow">A few customer favourites</p><h2>Featured treats</h2></div>
+            <a class="text-link" href="menu.html">See everything →</a>
+        </div>
+        <div id="featured-products" class="product-grid"><p class="loading-text">Loading products...</p></div>
+    </section>
+    <section class="story-strip">
+        <div class="story-image"><img src="https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery1.webp" alt="Donuts in the Porto's display"></div>
+        <div class="story-copy"><p class="eyebrow">A Quetta bakery stop</p><h2>Made for your sweet moments.</h2><p>Porto's is listed online for donuts, cakes, desserts and selected savoury bakery items. Browse the menu and find something for your next treat.</p><a class="button button-dark" href="about.html">About Porto's</a></div>
+    </section>
+    <section class="occasion-banner">
+        <div><p class="eyebrow">For the special days</p><h2>Planning a celebration?</h2><p>Send a custom cake enquiry and share what you have in mind.</p></div>
+        <a class="button button-light" href="custom-orders.html">Ask about a custom order</a>
+    </section>
+</main><footer class="site-footer">
+    <div class="footer-grid">
+        <div>
+            <div class="footer-brand">PORTO'S DONUTS</div>
+            <p>Sweet treats, cakes and bakery favourites in Quetta.</p>
+        </div>
+        <div>
+            <h3>Explore</h3>
+            <a href="menu.html">Our Menu</a>
+            <a href="about.html">About Porto's</a>
+            <a href="custom-orders.html">Custom Orders</a>
+        </div>
+        <div>
+            <h3>Get in touch</h3>
+            <a href="tel:+923168192611">+92 316 8192611</a>
+            <a href="contact.html">Locations and hours</a>
+            <a href="https://www.facebook.com/PortosBakeryQuetta/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© <span id="current-year"></span> Porto's Donuts Quetta</span>
+        <span>Student website prototype</span>
+    </div>
+</footer>
+</body>
+</html>

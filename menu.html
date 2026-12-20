@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Porto's Donuts</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/products.js" defer></script>
+    <script src="js/forms.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+    <div class="nav-wrap">
+        <a class="brand" href="index.html">
+            <img src="images/logo/portos-logo.jpg" alt="Porto's Donut logo">
+            <span>PORTO'S <small>DONUTS & BAKERY</small></span>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="custom-orders.html">Custom Orders</a>
+            <a href="contact.html">Contact</a>
+            <a class="cart-link" href="cart.html">Cart <span class="cart-count">0</span></a>
+        </nav>
+    </div>
+</header>
+<main>
+    <section class="page-banner"><p class="eyebrow">Something for every craving</p><h1>Our Menu</h1><p>Browse the products listed for Porto's and find a treat to enjoy.</p></section>
+    <section class="section menu-section">
+        <div class="menu-tools">
+            <div class="category-filters" id="category-filters">
+                <button class="filter-button active" data-category="All">All</button>
+                <button class="filter-button" data-category="Donuts">Donuts</button>
+                <button class="filter-button" data-category="Cakes">Cakes</button>
+                <button class="filter-button" data-category="Desserts">Desserts</button>
+                <button class="filter-button" data-category="Pastries">Pastries</button>
+                <button class="filter-button" data-category="Cookies">Cookies</button>
+                <button class="filter-button" data-category="Savoury">Savoury</button>
+            </div>
+            <div class="search-sort">
+                <input type="search" id="product-search" placeholder="Search the menu..." aria-label="Search products">
+                <select id="sort-products" aria-label="Sort products">
+                    <option value="default">Sort: Recommended</option>
+                    <option value="low">Price: Low to high</option>
+                    <option value="high">Price: High to low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </div>
+        </div>
+        <div class="menu-result-line"><span id="product-result-count">Loading menu...</span><span>Prices are in PKR</span></div>
+        <div id="product-grid" class="product-grid"><p class="loading-text">Loading products...</p></div>
+    </section>
+</main><footer class="site-footer">
+    <div class="footer-grid">
+        <div>
+            <div class="footer-brand">PORTO'S DONUTS</div>
+            <p>Sweet treats, cakes and bakery favourites in Quetta.</p>
+        </div>
+        <div>
+            <h3>Explore</h3>
+            <a href="menu.html">Our Menu</a>
+            <a href="about.html">About Porto's</a>
+            <a href="custom-orders.html">Custom Orders</a>
+        </div>
+        <div>
+            <h3>Get in touch</h3>
+            <a href="tel:+923168192611">+92 316 8192611</a>
+            <a href="contact.html">Locations and hours</a>
+            <a href="https://www.facebook.com/PortosBakeryQuetta/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© <span id="current-year"></span> Porto's Donuts Quetta</span>
+        <span>Student website prototype</span>
+    </div>
+</footer>
+</body>
+</html>

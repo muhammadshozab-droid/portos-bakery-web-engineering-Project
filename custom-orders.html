@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Orders | Porto's Donuts</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/products.js" defer></script>
+    <script src="js/forms.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+    <div class="nav-wrap">
+        <a class="brand" href="index.html">
+            <img src="images/logo/portos-logo.jpg" alt="Porto's Donut logo">
+            <span>PORTO'S <small>DONUTS & BAKERY</small></span>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="custom-orders.html">Custom Orders</a>
+            <a href="contact.html">Contact</a>
+            <a class="cart-link" href="cart.html">Cart <span class="cart-count">0</span></a>
+        </nav>
+    </div>
+</header>
+<main>
+    <section class="page-banner"><p class="eyebrow">Make it a little more special</p><h1>Custom Orders</h1><p>Share your cake or celebration idea with Porto's.</p></section>
+    <section class="section custom-order-layout">
+        <div class="custom-order-copy">
+            <img src="https://giftmixservices.com/wp-content/uploads/2022/10/IMG_20221014_155242.jpg" alt="Porto's chocolate cake">
+            <p class="eyebrow">For your special occasion</p>
+            <h2>Tell us what you're celebrating.</h2>
+            <p>Use this enquiry form to share the cake type, flavour, size and date you have in mind. This student project only shows a sample confirmation; it does not send an order to the bakery.</p>
+        </div>
+        <form id="custom-order-form" class="form-card">
+            <h2>Custom cake enquiry</h2>
+            <div class="form-row"><div class="form-group"><label for="customer-name">Your name</label><input id="customer-name" name="name" type="text" required></div><div class="form-group"><label for="customer-phone">Phone number</label><input id="customer-phone" name="phone" type="tel" pattern="[0-9+() -]{7,20}" required></div></div>
+            <div class="form-group"><label for="customer-email">Email address</label><input id="customer-email" name="email" type="email" required></div>
+            <div class="form-row"><div class="form-group"><label for="cake-type">Cake type</label><select id="cake-type" name="cakeType" required><option value="">Choose a cake type</option><option>Chocolate Cake</option><option>Black Forest Cake</option><option>Pineapple Cake</option><option>Milk Cake</option><option>Other / Not sure</option></select></div><div class="form-group"><label for="cake-size">Cake size</label><select id="cake-size" name="cakeSize" required><option value="">Choose a size</option><option>1 lb</option><option>2 lb</option><option>2.5 lb</option><option>3 lb</option><option>Need advice</option></select></div></div>
+            <div class="form-row"><div class="form-group"><label for="cake-flavour">Flavour</label><select id="cake-flavour" name="flavour" required><option value="">Choose a flavour</option><option>Chocolate</option><option>Vanilla</option><option>Red Velvet</option><option>Pineapple</option><option>Other / Not sure</option></select></div><div class="form-group"><label for="required-date">Required date</label><input id="required-date" name="date" type="date" required></div></div>
+            <div class="form-group"><label for="cake-notes">Design or other instructions</label><textarea id="cake-notes" name="notes" rows="4" placeholder="Tell us about colours, writing or other details..."></textarea></div>
+            <button class="button button-dark full-button" type="submit">Submit Enquiry</button>
+            <p id="custom-order-message" class="form-message" aria-live="polite"></p>
+        </form>
+    </section>
+</main><footer class="site-footer">
+    <div class="footer-grid">
+        <div>
+            <div class="footer-brand">PORTO'S DONUTS</div>
+            <p>Sweet treats, cakes and bakery favourites in Quetta.</p>
+        </div>
+        <div>
+            <h3>Explore</h3>
+            <a href="menu.html">Our Menu</a>
+            <a href="about.html">About Porto's</a>
+            <a href="custom-orders.html">Custom Orders</a>
+        </div>
+        <div>
+            <h3>Get in touch</h3>
+            <a href="tel:+923168192611">+92 316 8192611</a>
+            <a href="contact.html">Locations and hours</a>
+            <a href="https://www.facebook.com/PortosBakeryQuetta/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© <span id="current-year"></span> Porto's Donuts Quetta</span>
+        <span>Student website prototype</span>
+    </div>
+</footer>
+</body>
+</html>

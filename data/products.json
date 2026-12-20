@@ -1,0 +1,178 @@
+[
+    {
+        "id": 1,
+        "name": "Classic Glazed Donut",
+        "category": "Donuts",
+        "description": "A golden ring donut with a glossy sugar glaze.",
+        "price": 180,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery1.webp",
+        "available": true,
+        "featured": true
+    },
+    {
+        "id": 2,
+        "name": "Chocolate Drizzle Donut",
+        "category": "Donuts",
+        "description": "A donut topped with chocolate and a fine drizzle.",
+        "price": 220,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery2.webp",
+        "available": true,
+        "featured": true
+    },
+    {
+        "id": 3,
+        "name": "Chocolate Sprinkle Donut",
+        "category": "Donuts",
+        "description": "A chocolate-coated donut with colourful toppings.",
+        "price": 250,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery4.webp",
+        "available": true,
+        "featured": true
+    },
+    {
+        "id": 4,
+        "name": "Cream Donut",
+        "category": "Donuts",
+        "description": "A soft donut from Porto's displayed donut range.",
+        "price": 240,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery1.webp",
+        "available": true,
+        "featured": false
+    },
+    {
+        "id": 5,
+        "name": "Chocolate Cake (2.5 lb)",
+        "category": "Cakes",
+        "description": "A chocolate cake listed online for Porto's Donuts. Design may vary by availability.",
+        "price": 3200,
+        "priceStatus": "online",
+        "image": "https://giftmixservices.com/wp-content/uploads/2022/10/IMG_20221014_155242.jpg",
+        "available": true,
+        "featured": true
+    },
+    {
+        "id": 6,
+        "name": "Pineapple / Black Forest Cake",
+        "category": "Cakes",
+        "description": "A cake option listed alongside Porto's chocolate cake online. Confirm the available design and flavour.",
+        "price": 3000,
+        "priceStatus": "online",
+        "image": "https://giftmixservices.com/wp-content/uploads/2022/10/IMG_20221014_155254.jpg",
+        "available": true,
+        "featured": false
+    },
+    {
+        "id": 7,
+        "name": "Milk Cake",
+        "category": "Cakes",
+        "description": "Milk cake is mentioned by customers in online reviews of Porto's.",
+        "price": 450,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery3.webp",
+        "available": true,
+        "featured": true
+    },
+    {
+        "id": 8,
+        "name": "Cheesecake",
+        "category": "Desserts",
+        "description": "Cheesecake is listed among the desserts associated with Porto's.",
+        "price": 550,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery3.webp",
+        "available": true,
+        "featured": false
+    },
+    {
+        "id": 9,
+        "name": "Brownies",
+        "category": "Desserts",
+        "description": "Chocolate brownies are listed among Porto's dessert items.",
+        "price": 280,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery2.webp",
+        "available": true,
+        "featured": false
+    },
+    {
+        "id": 10,
+        "name": "Chocolate Cookies",
+        "category": "Cookies",
+        "description": "Chocolate cookies are included in online menu listings for Porto's.",
+        "price": 180,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery3.webp",
+        "available": true,
+        "featured": false
+    },
+    {
+        "id": 11,
+        "name": "Pastry",
+        "category": "Pastries",
+        "description": "Pastries are listed among the bakery items associated with Porto's.",
+        "price": 220,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery3.webp",
+        "available": true,
+        "featured": false
+    },
+    {
+        "id": 12,
+        "name": "Ice Cream",
+        "category": "Desserts",
+        "description": "Ice cream is listed among the desserts associated with Porto's.",
+        "price": 250,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery4.webp",
+        "available": true,
+        "featured": false
+    },
+    {
+        "id": 13,
+        "name": "Cheese Rolls",
+        "category": "Savoury",
+        "description": "Cheese rolls are mentioned in online menu listings for Porto's.",
+        "price": 180,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery1.webp",
+        "available": true,
+        "featured": false
+    },
+    {
+        "id": 14,
+        "name": "Sandwich",
+        "category": "Savoury",
+        "description": "Sandwiches are listed among the savoury items associated with Porto's.",
+        "price": 400,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery2.webp",
+        "available": true,
+        "featured": false
+    },
+    {
+        "id": 15,
+        "name": "Flija",
+        "category": "Desserts",
+        "description": "Flija appears in an online menu listing for Porto's. Confirm current availability.",
+        "price": 350,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery3.webp",
+        "available": true,
+        "featured": false
+    },
+    {
+        "id": 16,
+        "name": "Biscuits",
+        "category": "Cookies",
+        "description": "Biscuits are listed among Porto's bakery items.",
+        "price": 160,
+        "priceStatus": "sample",
+        "image": "https://tgqbqycxltdgbdyewxth.supabase.co/storage/v1/object/public/images/bakeries/portos/gallery3.webp",
+        "available": true,
+        "featured": false
+    }
+]

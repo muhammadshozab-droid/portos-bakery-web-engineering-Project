@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porto's Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="assets/portos-logo.jpg" alt="Porto's Donut logo">
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <main class="page-wrap admin-wrap">
+        <div class="page-heading">
+            <p class="eyebrow">PORTO'S BAKERY</p>
+            <h1>Product Administration</h1>
+            <p>Add new products, update menu information and manage availability.</p>
+        </div>
+
+        <section id="admin-login" class="admin-panel admin-login">
+            <h2>Admin Access</h2>
+            <p>Enter the admin password to manage the product menu.</p>
+            <form id="login-form">
+                <label for="admin-password">Password</label>
+                <input type="password" id="admin-password" required>
+                <button type="submit" class="button">Open Admin Page</button>
+                <p id="login-message" class="admin-message"></p>
+            </form>
+        </section>
+
+        <section id="admin-content" class="admin-content" hidden>
+            <div class="admin-topline">
+                <div>
+                    <h2>Manage Menu Products</h2>
+                    <p>Add a new product or select an existing product to edit it.</p>
+                </div>
+                <button type="button" id="logout-button" class="admin-light-button">Log Out</button>
+            </div>
+
+            <div class="admin-columns">
+                <section class="admin-panel">
+                    <h2 id="form-title">Add Product</h2>
+                    <form id="product-form">
+                        <label for="product-name">Product Name</label>
+                        <input type="text" id="product-name" required>
+
+                        <label for="product-category">Category</label>
+                        <select id="product-category" required>
+                            <option value="Donuts">Donuts</option>
+                            <option value="Cakes">Cakes</option>
+                            <option value="Pastries">Pastries</option>
+                            <option value="Desserts">Desserts</option>
+                            <option value="Cookies">Cookies</option>
+                            <option value="Savoury">Savoury</option>
+                        </select>
+
+                        <label for="product-price">Price (PKR)</label>
+                        <input type="number" id="product-price" min="1" step="1" required>
+
+                        <label for="product-description">Description</label>
+                        <textarea id="product-description" rows="3" required></textarea>
+
+                        <label for="product-image">Image Path or URL</label>
+                        <input type="text" id="product-image" placeholder="images/donuts/item.jpg" required>
+
+                        <label class="admin-check">
+                            <input type="checkbox" id="product-available" checked>
+                            Product is available
+                        </label>
+
+                        <div class="admin-form-buttons">
+                            <button type="submit" class="button" id="save-product-button">Add Product</button>
+                            <button type="button" id="cancel-edit-button" class="admin-light-button" hidden>Cancel Edit</button>
+                        </div>
+                        <p id="product-message" class="admin-message"></p>
+                    </form>
+                </section>
+
+                <section class="admin-panel admin-list-panel">
+                    <div class="admin-list-heading">
+                        <div>
+                            <h2>Current Products</h2>
+                            <p id="product-count">0 products</p>
+                        </div>
+                        <button type="button" id="reset-products-button" class="admin-light-button">Restore Original Menu</button>
+                    </div>
+                    <div class="admin-table-wrap">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                    <th>Availability</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-products-list"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+            <p class="admin-warning">Changes are saved in this browser only. This page is suitable for local coursework testing, not secure public administration.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <strong>PORTO'S DONUT</strong>
+        <p>Product administration</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
